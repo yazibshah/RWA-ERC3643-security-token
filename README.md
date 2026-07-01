@@ -1,4 +1,4 @@
-# RWA Permissioned Token — Project 1
+# RWA Permissioned Token
 
 A minimal ERC-3643-style permissioned security token, built with Foundry. This is the first
 project from the RWA developer roadmap (Phase 2: Token Standards & Compliance Infrastructure).
